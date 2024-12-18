@@ -14,4 +14,4 @@ I focus on creating maintainable architecture and improving developer efficiency
 
 - 💬  Pronouns: He/Him
 
-You can learn more about me and my past experience [on my blog.](https://dmytros.blog/)
+You can learn more about me [on my blog.](https://dmytros.blog/)

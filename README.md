@@ -2,14 +2,7 @@
 
 I am Software engineer specializing in Apple platforms.
 
-## My Expertise
-
-I focus on creating maintainable architecture and improving developer efficiency by:
-
-- 📐  Designing flexible architecture that is easy to maintain
-- ⚙️  Creating automation for common code tasks
-- 👥  Establishing best practices for architecture, and testing
-- In my free time, I work with various programming languages. I currently use Go, Python, and TypeScript regularly, and occasionally C++ and C.
+Passionate about system design - from backend architectures and operating systems to low-level, secure systems, AI/ML, and game development. Basketball fan.
 
 ## Talking with Me
 

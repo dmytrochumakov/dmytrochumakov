@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I am Software engineer specializing in Apple platforms.
+I am Software engineer specializing in Apple platforms and Go backend.
 
 Passionate about system design - from backend architectures and operating systems to low-level, secure systems, AI/ML, and game development. Basketball fan.
 
